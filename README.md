@@ -32,7 +32,6 @@
 <a href="https://github.com/normalllll/Irodori-TTS-Desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Irodori-TTS-Desktop-dark.svg"><img src="assets/cards/Irodori-TTS-Desktop-light.svg" alt="Irodori-TTS-Desktop" width="49%"></picture></a>
 <br>
 <a href="https://github.com/normalllll/flutter-ui-automation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/flutter-ui-automation-dark.svg"><img src="assets/cards/flutter-ui-automation-light.svg" alt="flutter-ui-automation" width="49%"></picture></a>
-<a href="https://github.com/normalllll/codex-relay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/codex-relay-dark.svg"><img src="assets/cards/codex-relay-light.svg" alt="codex-relay" width="49%"></picture></a>
 </p>
 <!-- cards:end -->
 
